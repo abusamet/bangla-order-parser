@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bangla-order-parser"
+version = "0.1.0"
+description = "Parse Bangla, Banglish and English Facebook-commerce order messages from Bangladesh into structured JSON"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Abu Samet Ibna Haque" },
+]
+keywords = ["bangla", "banglish", "f-commerce", "order-parser", "messenger", "ai-agents", "automation", "bangladesh"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# No optional dependencies: the library and CLI are standard-library only.
+
+[project.scripts]
+bangla-order-parser = "bangla_order_parser.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abusamet/bangla-order-parser"
+Repository = "https://github.com/abusamet/bangla-order-parser"
+Issues = "https://github.com/abusamet/bangla-order-parser/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
