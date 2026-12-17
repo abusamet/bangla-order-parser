@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="bangla-order-parser banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1628"/>
+      <stop offset="1" stop-color="#12294d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a227"/>
+      <stop offset="1" stop-color="#f2d06b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="0" y="352" width="1280" height="8" fill="url(#gold)"/>
+  <circle cx="1120" cy="70" r="150" fill="none" stroke="#c9a227" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1120" cy="70" r="100" fill="none" stroke="#c9a227" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="80" y="120" font-family="monospace" font-size="26" fill="#f2d06b">{ }  facebook-commerce · messenger · ai agents</text>
+  <text x="76" y="195" font-family="sans-serif" font-size="72" font-weight="bold" fill="#ffffff">bangla-order-parser</text>
+  <text x="80" y="252" font-family="sans-serif" font-size="30" fill="#c7d3e8">Bangla · Banglish · English order messages → structured JSON</text>
+  <text x="80" y="305" font-family="sans-serif" font-size="22" fill="#8fa5c4">Phone, quantity, colour, size, payment, area, missing fields — stdlib-only Python</text>
+</svg>

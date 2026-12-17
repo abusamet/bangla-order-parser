@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="bangla-order-parser architecture diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c9a227"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="300" fill="#0a1628"/>
+  <text x="40" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ffffff">How it works</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="40" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+    <text x="140" y="152" font-size="20" fill="#ffffff">Order message</text>
+    <text x="140" y="180" font-size="15" fill="#c7d3e8">Bangla / Banglish</text>
+    <text x="140" y="202" font-size="15" fill="#c7d3e8">/ English, mixed</text>
+
+    <rect x="320" y="110" width="220" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+    <text x="430" y="152" font-size="20" fill="#ffffff">Normalize + lexicon</text>
+    <text x="430" y="180" font-size="15" fill="#c7d3e8">Bangla digits, colours,</text>
+    <text x="430" y="202" font-size="15" fill="#c7d3e8">areas, quantity words</text>
+
+    <rect x="620" y="110" width="220" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+    <text x="730" y="152" font-size="20" fill="#ffffff">Rule extractors</text>
+    <text x="730" y="180" font-size="15" fill="#c7d3e8">phone · size · payment</text>
+    <text x="730" y="202" font-size="15" fill="#c7d3e8">address · amount · urgency</text>
+
+    <rect x="920" y="80" width="240" height="80" rx="14" fill="#1a3a66" stroke="#f2d06b" stroke-width="2"/>
+    <text x="1040" y="114" font-size="20" fill="#ffffff">Structured JSON</text>
+    <text x="1040" y="140" font-size="15" fill="#c7d3e8">+ completeness score</text>
+
+    <rect x="920" y="190" width="240" height="80" rx="14" fill="#1a3a66" stroke="#f2d06b" stroke-width="2"/>
+    <text x="1040" y="224" font-size="20" fill="#ffffff">Missing fields</text>
+    <text x="1040" y="250" font-size="15" fill="#c7d3e8">+ next questions (2 langs)</text>
+  </g>
+
+  <g stroke="#c9a227" stroke-width="3" fill="none">
+    <line x1="244" y1="165" x2="312" y2="165" marker-end="url(#arrow)"/>
+    <line x1="544" y1="165" x2="612" y2="165" marker-end="url(#arrow)"/>
+    <path d="M 844 140 L 884 140 L 884 120 L 912 120" marker-end="url(#arrow)"/>
+    <path d="M 844 195 L 884 195 L 884 230 L 912 230" marker-end="url(#arrow)"/>
+  </g>
+  <text x="40" y="272" font-family="sans-serif" font-size="15" fill="#8fa5c4">Deterministic, stdlib-only, no ML — a human always confirms the order.</text>
+</svg>
