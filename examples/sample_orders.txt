@@ -1,0 +1,11 @@
+# Sample orders for bangla-order-parser. All names and phone numbers are fictional.
+amar nam Rahim Uddin, 2 ta lal shirt size XL, Mirpur house 5 road 2, cod, phone 01712345678, taratari lagbe
+আমার নাম করিম উদ্দিন, দুইটা নীল পাঞ্জাবি সাইজ ৪২, ঢাকার বাইরে খুলনা, বিকাশে পেমেন্ট, ০১৮১২৩৪৫৬৭৮, ৳১,২০০ আজকেই লাগবে
+Name: Fatema Begum, akta golapi saree, Uttara sector 11, nagad e payment korbo, +8801912345678
+akta kalo tshirt M size, dhakar bhitore Dhanmondi, cash on delivery, 01612345678
+tinta shada panjabi lagbe, Chattogram, bank transfer, phone 01512345678, dam 2400 tk
+আমার নাম সুমাইয়া, একটা সবুজ শাড়ি, ঢাকার ভিতরে বাড্ডা, ক্যাশ অন ডেলিভারি, 01312345678
+2 pcs akashi colour shirt size L, Gulshan, house 10 road 5, cod, 01412345678, urgent
+pachti holud kurti, Sylhet, dhakar bahire, rocket e taka pathabo, 01987654321
+duita beguni hijab, Narayanganj, thikana: Flat 7B, Block C, Rampura, bkash, 01787654321
+ekta sonali ghori lagbe, Cox's Bazar e pathaben, 850 tk budget, phone 01887654321, kalke dileo hobe
